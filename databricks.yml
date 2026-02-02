@@ -1,0 +1,7 @@
+bundle:
+  name: my-bundle
+
+artifacts:
+  default:
+    type: wheel
+    build: python setup.py bdist_wheel
